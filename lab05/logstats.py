@@ -1,13 +1,18 @@
 def parse_event(line):
     line = line.strip()
-
+    level = ''
     if not line:
         raise ValueError("Empty line")
 
     parts = line.split(maxsplit=2)
 
     if len(parts) != 3:
-        raise ValueError("Broken line")
+        level = 'BROKEN'
+        return {
+        "time": 1,
+        "level": level,
+        "message": 0
+    }
 
     time, level, message = parts
 
