@@ -1,5 +1,4 @@
 def parse_record(line: str) -> dict:
-    """Разбирает строку формата город;температура;дата."""
     parts = line.strip().split(";")
 
     if len(parts) != 3:
@@ -23,9 +22,7 @@ def parse_record(line: str) -> dict:
         "date": date,
     }
 
-
 def read_valid(lines: list[str]) -> list[dict]:
-    """Возвращает корректные записи, пропуская пустые и ошибочные строки."""
     records = []
 
     for line in lines:
@@ -39,9 +36,7 @@ def read_valid(lines: list[str]) -> list[dict]:
 
     return records
 
-
 def average_by_city(records: list[dict]) -> dict:
-    """Вычисляет среднюю температуру для каждого города."""
     totals = {}
     counts = {}
 
@@ -57,9 +52,7 @@ def average_by_city(records: list[dict]) -> dict:
         for city in totals
     }
 
-
 def warmest_city(records: list[dict]) -> str:
-    """Возвращает город с самой высокой средней температурой."""
     averages = average_by_city(records)
 
     if not averages:
