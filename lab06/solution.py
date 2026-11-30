@@ -15,7 +15,7 @@ def deepest_path(paths):
     return min(paths, key=lambda p: (-p.count("/"), p))
 
 def human_size(n_bytes):
-    units = ["КБ", "МБ", "ГБ", "ТБ"]
+    units = ['Б', "КБ", "МБ", "ГБ", "ТБ"]
     if n_bytes < 1024: return f"{int(n_bytes)} Б"
     info = float(n_bytes)
     count = 0
