@@ -4,7 +4,7 @@ def parse_event(line):
     if not line:
         raise ValueError("Empty line")
 
-    parts = line.split(" ", 2)
+    parts = line.split(maxsplit=2)
 
     if len(parts) != 3:
         raise ValueError("Broken line")
@@ -12,7 +12,7 @@ def parse_event(line):
     time, level, message = parts
 
     if level not in ("DEBUG", "INFO", "WARNING", "ERROR"):
-        raise ValueError("Unknown level")
+        level = "BROKEN"
 
     return {
         "time": time,
@@ -22,13 +22,7 @@ def parse_event(line):
 
 
 def count_levels(lines):
-    counts = {
-        "BROKEN": 0,
-        "DEBUG": 0,
-        "ERROR": 0,
-        "INFO": 0,
-        "WARNING": 0
-    }
+    counts = {}
 
     for line in lines:
         if not line.strip():
@@ -36,9 +30,14 @@ def count_levels(lines):
 
         try:
             event = parse_event(line)
+            if event["level"] not in counts:
+                counts[event["level"]] = 0
             counts[event["level"]] += 1
         except ValueError:
-            counts["BROKEN"] += 1
+            event = parse_event(line)
+            if event["level"] not in counts:
+                counts[event["level"]] = 0
+                counts["BROKEN"] += 1
 
     return counts
 
