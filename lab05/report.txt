@@ -1,0 +1,9 @@
+Отчёт по журналу
+
+BROKEN: 2
+DEBUG: 4
+ERROR: 7
+INFO: 11
+WARNING: 5
+
+Частые ошибки:
