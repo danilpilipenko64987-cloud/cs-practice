@@ -1,7 +1,7 @@
 import numpy as np
 
 def make_table(rows, columns):
-    return [[i for i in range(columns)] for _ in range(rows)]
+    return [[x+(columns)*_ for x in range(columns)] for _ in range(rows)]
 
 def rectangle(matrix, row_start, row_stop, column_start, column_stop):
     return [row[column_start:column_stop] for row in matrix[row_start:row_stop]]
@@ -14,10 +14,12 @@ def replace_rectangle(matrix, row_start, row_stop, column_start, column_stop, va
     return new_matrix
 
 def matrix_vector_product(matrix, vector):
-    return np.array(matrix) @ np.array(vector)
+    g = (np.array(matrix) @ np.array(vector)).tolist()
+    return [float(x) for x in g]
 
 def matrix_multiply(left, right):
-    return np.array(left) @ np.array(right)
+    g = (np.array(left) @ np.array(right)).tolist()
+    return [[float(x) for x in p] for p in g]
 
 def transpose_matrix(matrix):
     return np.array(matrix).T.tolist()
@@ -32,3 +34,4 @@ def tensor_channel_mean(tensor):
 def point_distance(first, second):
     return round(float(np.linalg.norm(np.array(second) - np.array(first))), 6)
 
+print(matrix_multiply([[1, 2, 3]], [[1], [0], [2]]))
