@@ -8,7 +8,7 @@ def vector_report(values):
     return {
         'third': arr[2],
         'last':  arr[-1],
-        'mid_slice': arr[2:6].tolist(),
+        'middle': arr[2:6].tolist(),
         'every_second': arr[::2].tolist(),
         'reversed': arr[::-1].tolist()
     }
@@ -26,4 +26,4 @@ def cap_above(values, limit):
     return arr.tolist()
 
 def celsius_to_fahrenheit(values):
-    return [c * 9.0 / 5.0 + 32.0 for c in values].tolist()
+    return [c * 9.0 / 5.0 + 32.0 for c in values]
