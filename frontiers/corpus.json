@@ -1,0 +1,372 @@
+[
+  {
+    "id": "F01",
+    "text": "The Engineer is a playable character in Risk of Rain 2.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F02",
+    "text": "With an assortment of deployable gadgets, the Engineer's strength comes not from him alone, but rather his ability to set up a variety of defensive measures.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F03",
+    "text": "The Engineer's signature ability is his deployable turrets, which gain the same items that Engineer himself has. This makes him unique, as item selection doesn't necessarily come down to what benefits himself, but also what can benefit his turrets.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F04",
+    "text": "Completing the Engineering Perfection challenge will unlock Engineer as a playable survivor.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F05",
+    "text": "Bouncing Grenades is a Primary skill that allows the player to charge up to 8 grenades that deal 100% damage each.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F06",
+    "text": "When charging Bouncing Grenades, the player can sprint while charging by starting the charge and then sprinting, which needs to be repeated for every attack.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F07",
+    "text": "Pressure Mines is a Secondary skill with an 8-second cooldown that places a two-stage mine dealing 300% damage, or 900% if fully armed.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F08",
+    "text": "Mines take a few seconds to arm to their full 900% damage potential, indicated by a large green circle and a shaft of light from the mine's center.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F09",
+    "text": "Mines do not stick to allies or enemies, but they do stick to Bubble Shield. The explosion has no damage falloff.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F10",
+    "text": "When fully armed, the detection radius of a mine is 7.5 meters.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F11",
+    "text": "Spider Mines are another Secondary skill with an 8-second cooldown that places a robot mine dealing 600% damage when an enemy walks nearby.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F12",
+    "text": "Spider Mines are unlocked via the Engineer: 100% Calculated Challenge, which requires defeating the teleporter boss in less than 5 seconds after it spawns.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F13",
+    "text": "Spider Mines do not need to arm, making them a more immediate offensive option that deals an immediate 600% damage if thrown directly onto enemies.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F14",
+    "text": "Spider Mines actively seek out enemies that enter their radius, rather than requiring enemies to come close to them.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F15",
+    "text": "Bubble Shield is a Utility skill with a 25-second cooldown that places an impenetrable shield blocking all incoming damage.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F16",
+    "text": "The Bubble Shield lasts for 15 seconds, covering an estimated 9.75-meter radius, and only one can be active at a time.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F17",
+    "text": "Enemies can move inside the Bubble Shield barrier, negating its effects, but anything can fire outwards from it.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F18",
+    "text": "Nothing can fire through the Bubble Shield inwards, not even players or their allies.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F19",
+    "text": "Thermal Harpoons is a Utility skill with a 2.5-second cooldown that launches heatseeking harpoons dealing 500% damage each.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F20",
+    "text": "Thermal Harpoons are unlocked via the Engineer: Zero Sum Challenge, which requires finishing charging the teleporter with zero monsters remaining on the stage.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F21",
+    "text": "Pressing the utility key enters painting mode, where holding down the primary key and moving the cursor over enemies paints targets.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F22",
+    "text": "Up to 4 harpoons can be painted onto 1-4 targets, and each harpoon takes 0.3 seconds to lock onto an enemy.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F23",
+    "text": "Harpoons do not recharge while in painting mode and cannot be fired without a target.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F24",
+    "text": "Fired harpoons that no longer have a target will redirect to the nearest target, allowing for swarm builds by constantly firing at a single target.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F25",
+    "text": "Painting mode can be cancelled by pressing the secondary key, which depletes no charges and fires no harpoons.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F26",
+    "text": "Thermal Harpoons are treated as missiles for the Pocket I.C.B.M., tripling the amount of projectiles fired per cast and increasing their damage with more stacks.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F27",
+    "text": "TR12 Gauss Auto-Turret is a Special skill with a 30-second cooldown that places a turret inheriting all your items.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F28",
+    "text": "The TR12 Gauss Auto-Turret fires a cannon for 100% damage and can place up to 2 turrets.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F29",
+    "text": "Up to 3 TR12 Gauss Auto-Turrets can be placed if the Engineer has a Lysate Cell, but additional stacks do not grant more turrets.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F30",
+    "text": "TR58 Carbonizer Turret is another Special skill with a 30-second cooldown that places a mobile turret inheriting all your items.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F31",
+    "text": "The TR58 Carbonizer Turret fires a laser for 200% damage per second that slows enemies and can place up to 2 turrets.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F32",
+    "text": "TR58 Carbonizer Turrets are unlocked via the Engineer: Better With Friends Challenge, which requires recruiting 12 minions at one time.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F33",
+    "text": "These turrets follow the Engineer and stick close by him, with a laser that has no damage falloff but inflicts a slow effect.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F34",
+    "text": "The maximum target range for TR58 Carbonizer Turrets appears to be noticeably shorter than that of the TR12 Gauss Auto-Turrets.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F35",
+    "text": "Turrets will not receive new items that Engineer picks up after they have been deployed; their items are only updated upon redeployment.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F36",
+    "text": "Turrets will not inherit Queen's Gland, Empathy Cores, Focused Convergence, Lepton Daisy, Halcyon Seed, and Warbanner.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F37",
+    "text": "The Visions of Heresy replace the turrets' primary attack with Hungering Gaze, significantly increasing their raw damage and proc potential.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F38",
+    "text": "The Shuriken allows the turrets to throw shurikens for extra damage and range, giving them an easy way to activate Kjaro's, Runald's, and Singularity Bands.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F39",
+    "text": "The turrets cannot use their inherited equipment unless it has a passive effect, even with Gesture of the Drowned.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F40",
+    "text": "Thus the only equipment that have any effect on turrets are the Fuel Array and any Elite Equipment.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F41",
+    "text": "The TR12 Gauss Auto-Turrets and TR58 Carbonizer Turrets have almost identical damage output and proc rate, making on-hit items like the Tri-Tip Dagger universally good for both.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F42",
+    "text": "The turrets' attacks do not have a specific maximum range, but instead have a maximum distance where they will notice and attack an enemy.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F43",
+    "text": "This is particularly problematic for fighting airborne enemies, as TR58 Carbonizer Turrets will rarely target them due to their shorter maximum range.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F44",
+    "text": "Acquiring a Purity will reduce the cooldown of Thermal Harpoons and Hungering Gaze to 0.5 seconds.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F45",
+    "text": "When using both Purity and Visions of Heresy, the turrets' raw damage output is dramatically increased to 4 times their normal amount.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F46",
+    "text": "Thermal Harpoons can be further augmented with Pocket I.C.B.M., leading to a huge barrage of harpoons every few seconds.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F47",
+    "text": "Both Pressure Mines and Spider Mines can be stuck onto the outside surface of the Bubble Shield.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F48",
+    "text": "Crowbars are highly useful for both mines, and placing Spider Mines on elevated positions may allow them to jump onto airborne enemies.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F49",
+    "text": "Spider Mines can also be placed onto allies and other Survivors, unlike the immobile Pressure Mines.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F50",
+    "text": "Stacking Bandolier can lead to constant uptime of Bubble Shield, allowing for good cover and refreshing the turrets' cooldown.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F51",
+    "text": "A single Hardlight Afterburner allows for nearly 100% uptime of Bubble Shield, and the Bubble Shield can be used to avoid the Genesis Supernova.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F52",
+    "text": "Moving the targeting reticle of Thermal Harpoons off of a target resets the lock-on delay, allowing the player to immediately target them again.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F53",
+    "text": "Stacking several Bustling Fungus and placing TR12 Gauss Auto-Turrets beside one another is an effective method for dealing with bosses and high-damage enemies.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F54",
+    "text": "It is not recommended to pick up Transcendence if using the Bustling Fungus strategy, as it heals based on a percentage of max HP which will become 1.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F55",
+    "text": "Acquiring Rejuvenation Rack, N'kuhana's Opinion, and as many Bustling Fungus as possible will allow the stationary TR12 Gauss Auto-Turret to unleash a constant barrage of attacks.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F56",
+    "text": "It is not recommended to obtain Weeping Fungus if using the TR12 Gauss Auto-Turrets, as it will not activate healing on Engineer's stationary turrets.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F57",
+    "text": "Red Whip is extremely strong on Engineer as his placement of turrets do not deactivate its buff, and he can fully utilize Thermal Harpoons without negating its effects.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F58",
+    "text": "TR12 Gauss Auto-Turrets can block each other's shots if they're placed too close to each other, so careful placement maximizes damage output.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F59",
+    "text": "A fantastic and consistent placement of turrets is upon the spikes on the Teleporter, as they will be protected from any grounded enemies.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F60",
+    "text": "There are also some spots on maps where it is possible to place turrets within the terrain, allowing them to still fire outwards but be unable to be damaged.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F61",
+    "text": "Getting plenty of AoE and/or on-hit items for the player's TR58 Carbonizer Turrets, along with some healing items like Monster Tooth, will turn them into fairly self-sufficient powerhouses.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F62",
+    "text": "Stacking Harvester's Scythe and enough Lens-Maker's Glasses to reach guaranteed critical strike chance is a method to amass large amounts of healing on TR58 Carbonizer Turrets.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F63",
+    "text": "Due to the aggressive behavior of TR58 Carbonizer Turrets, Focus Crystals might be useful when they haphazardly charge into enemies.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F64",
+    "text": "Both turrets greatly benefit from Dio's Best Friend, as the 3-second invincibility time will always reset on newly deployed turrets.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F65",
+    "text": "The Pluripotent Larva has a similar effect, although it corrupts all possible items into void items, which is especially pertinent for the Bustling Fungus strategy.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F66",
+    "text": "Engineer does not gain gold when his turrets are hit if they have the Roll of Pennies.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F67",
+    "text": "Both turrets benefit from the Wake of Vultures and have a good chance of stacking multiple Elite buffs at a time.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F68",
+    "text": "TR12 Gauss Auto-Turrets can be used to press the pressure plates on Abandoned Aqueduct, though TR58 Carbonizer Turrets are liable to walk off them.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F69",
+    "text": "A very risky but rewarding strategy is to acquire the Fuel Array at the start of a run, as both turrets get their own and will explode when sufficiently damaged.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F70",
+    "text": "Having a Lysate Cell lets Engineer deploy 3 turrets at a time, instead of 2, but stacking more Lysate Cells will not further increase the number of turrets.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F71",
+    "text": "Players should be aware that their turrets' kills don't count toward the user's Infusion HP boost, requiring them to each kill 100 enemies to receive the full boost.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F72",
+    "text": "The Spare Drone Parts will dramatically empower the turrets, giving them more attack speed, reduced cooldowns, an extra chain gun attack, and a bonus attack akin to an AtG Missile Mk. 1.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F73",
+    "text": "The boss (and most AI entities in the game) only switches targets whenever their current one is dead or they receive damage from a different entity.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  },
+  {
+    "id": "F74",
+    "text": "So as long as the Engineer does not attack Mithrix directly, aggro will not swap between them and their turrets.",
+    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+  }
+]
