@@ -1,372 +1,297 @@
 [
   {
-    "id": "F01",
-    "text": "The Engineer is a playable character in Risk of Rain 2.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R01",
+    "text": "Mercenary: Description: Mercenary is a playable character in Risk of Rain 2. A highly mobile and maneuverable fighter, the Mercenary strikes swiftly and rapidly to devastate enemies, gaining both invincibility and mobility with his various attacks. Due to his skills' low cooldowns, further reduced by Expose, his playstyle focuses on chaining attacks. Completing the True Respite challenge unlocks Mercenary.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F02",
-    "text": "With an assortment of deployable gadgets, the Engineer's strength comes not from him alone, but rather his ability to set up a variety of defensive measures.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R02",
+    "text": "Mercenary: Stats: Health: 110 (+33 per level). Health Regen: 1.5/s (+0.3 per level). Damage: 12 (+2.4 per level). Speed: 7 m/s. Acceleration: 80. Mass: 150. Armor: 20.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F03",
-    "text": "The Engineer's signature ability is his deployable turrets, which gain the same items that Engineer himself has. This makes him unique, as item selection doesn't necessarily come down to what benefits himself, but also what can benefit his turrets.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R03",
+    "text": "Mercenary: Passive: Cybernetic Enhancements. The Mercenary can jump twice. The second jump's height is slightly lower than the first. Wax Quail's jump boost applies to both base jumps. Additional jumps from Hopoo Feather use the second jump's front flip animation.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F04",
-    "text": "Completing the Engineering Perfection challenge will unlock Engineer as a playable survivor.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R04",
+    "text": "Mercenary: Skill: Laser Sword. Type: Primary. Proc coefficient: 1.0. Description: Agile. Slice in front for 130% damage. Every third hit strikes in a greater area and Exposes enemies. Base swing speed is 0.42s, with a 0.64s recovery after the third swing. Using another skill during the third swing cancels recovery while keeping its hitbox active.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F05",
-    "text": "Bouncing Grenades is a Primary skill that allows the player to charge up to 8 grenades that deal 100% damage each.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R05",
+    "text": "Mercenary: Skill: Whirlwind. Type: Secondary. Cooldown: 2.5s. Proc coefficient: 1.0 x 2. Quickly slice horizontally twice, dealing 2x200% damage. If airborne, slice vertically instead. Attack speed improves animation speed but decreases travel distance.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F06",
-    "text": "When charging Bouncing Grenades, the player can sprint while charging by starting the charge and then sprinting, which needs to be repeated for every attack.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R06",
+    "text": "Mercenary: Skill: Rising Thunder. Type: Secondary. Cooldown: 2.5s. Proc coefficient: 1.0. Unleash a slicing uppercut, dealing 550% damage and sending you airborne. Challenge: Mercenary: Demon of the Skies. Attack speed improves animation speed but decreases height gained.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F07",
-    "text": "Pressure Mines is a Secondary skill with an 8-second cooldown that places a two-stage mine dealing 300% damage, or 900% if fully armed.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R07",
+    "text": "Mercenary: Skill: Blinding Assault. Type: Utility. Cooldown: 8s. Proc coefficient: 1.0. Dash forward, dealing 300% damage. If you hit an enemy, you can dash again, up to three total. Stuns enemies. Each dash grants approximately 0.6 seconds of invulnerability. Movement speed bonuses improve total distance.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F08",
-    "text": "Mines take a few seconds to arm to their full 900% damage potential, indicated by a large green circle and a shaft of light from the mine's center.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R08",
+    "text": "Mercenary: Skill: Focused Assault. Type: Utility. Cooldown: 8s. Proc coefficient: 1.0. Dash forward, dealing 700% damage and Exposing enemies after 1 second. Stuns enemies. Challenge: Mercenary: Flash of Blades. Movement speed bonuses improve total distance.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F09",
-    "text": "Mines do not stick to allies or enemies, but they do stick to Bubble Shield. The explosion has no damage falloff.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R09",
+    "text": "Mercenary: Skill: Eviscerate. Type: Special. Cooldown: 6s. Proc coefficient: 1.0 x 7+. Target the nearest enemy, attacking them repeatedly for 110% damage. You cannot be hit during the duration. Lasts 1.3s, with an additional 0.6s of invincibility afterwards. Deals seven hits at base attack speed. If no enemy is targeted, Mercenary dashes forward.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F10",
-    "text": "When fully armed, the detection radius of a mine is 7.5 meters.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R10",
+    "text": "Mercenary: Skill: Slicing Winds. Type: Special. Cooldown: 6s. Proc coefficient: 1.0 x 8. Fire a wind of blades that attack up to three enemies for 8x100% damage. The last hit Exposes enemies. Challenge: Mercenary: Ethereal.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F11",
-    "text": "Spider Mines are another Secondary skill with an 8-second cooldown that places a robot mine dealing 600% damage when an enemy walks nearby.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R11",
+    "text": "Mercenary: Tech: Using another skill during Laser Sword's third-hit animation keeps its hitbox active, even while Mercenary moves. This is called an M1 extension and enables fast combos, cancels recovery, and allows Expose application or additional burst damage.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F12",
-    "text": "Spider Mines are unlocked via the Engineer: 100% Calculated Challenge, which requires defeating the teleporter boss in less than 5 seconds after it spawns.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R12",
+    "text": "Mercenary: Tech: Whirlwind can be used on slanted edges or ramps to launch Mercenary vertically, gaining height for looking around, reaching high areas, or using H3AD-5T v2.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F13",
-    "text": "Spider Mines do not need to arm, making them a more immediate offensive option that deals an immediate 600% damage if thrown directly onto enemies.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R13",
+    "text": "Mercenary: Tech: Blinding Assault can be canceled mid-dash by using Whirlwind or Rising Thunder. This shortens the dash and helps avoid overshooting. Slicing Winds can also be canceled by using Whirlwind, Rising Thunder, Blinding Assault, or Focused Assault.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F14",
-    "text": "Spider Mines actively seek out enemies that enter their radius, rather than requiring enemies to come close to them.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R14",
+    "text": "Mercenary: Tips: Strafe around enemies and try to stay behind them. Prioritize immediate threats, but flee if things become dangerous. Do not rely entirely on invincibility frames; avoid being hit whenever possible.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F15",
-    "text": "Bubble Shield is a Utility skill with a 25-second cooldown that places an impenetrable shield blocking all incoming damage.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R15",
+    "text": "Mercenary: Tips: Whirlwind is smoother and easier to combo with than Rising Thunder. Rising Thunder has higher damage output (550% compared to Whirlwind's 400%) and provides quick vertical movement.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F16",
-    "text": "The Bubble Shield lasts for 15 seconds, covering an estimated 9.75-meter radius, and only one can be active at a time.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R16",
+    "text": "Mercenary: Tips: Only Mercenary benefits from hitting an Exposed enemy. If another character or ally hits an Exposed enemy, the debuff is not removed and the ally receives no additional damage or cooldown reduction.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F17",
-    "text": "Enemies can move inside the Bubble Shield barrier, negating its effects, but anything can fire outwards from it.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R17",
+    "text": "Mercenary: Tips: Against bosses, Mercenary can remain airborne by chaining Whirlwind, Eviscerate, Whirlwind, Laser Sword attacks, and double jumps. Laser Sword has a slight vacuum effect and can help stay close to larger enemies.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F18",
-    "text": "Nothing can fire through the Bubble Shield inwards, not even players or their allies.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R18",
+    "text": "Mercenary: Tips: Bonus attack speed narrows the window for Laser Sword extensions and shortens the distance traveled by Whirlwind and Rising Thunder. However, it shortens skill cast times and gives additional Eviscerate hits.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F19",
-    "text": "Thermal Harpoons is a Utility skill with a 2.5-second cooldown that launches heatseeking harpoons dealing 500% damage each.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R19",
+    "text": "Mercenary: Tips: A single Purity allows Whirlwind and Rising Thunder to be used continuously because of their short cooldowns. This can provide reusable dashes or indefinite upward movement, but significantly reduces overall proc chances without a 57 Leaf Clover.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F20",
-    "text": "Thermal Harpoons are unlocked via the Engineer: Zero Sum Challenge, which requires finishing charging the teleporter with zero monsters remaining on the stage.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R20",
+    "text": "Mercenary: Tips: Blinding Assault's cooldown reset leaves enough time to use Laser Sword three times or combine Whirlwind with Laser Sword before dashing again. Eviscerate or Slicing Winds can also be used between dashes if activated immediately.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F21",
-    "text": "Pressing the utility key enters painting mode, where holding down the primary key and moving the cursor over enemies paints targets.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R21",
+    "text": "Mercenary: Tips: Well-timed Blinding Assault uses can maintain invulnerability using only the utility skill. Focused Assault can achieve this too, but requires more finesse.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F22",
-    "text": "Up to 4 harpoons can be painted onto 1-4 targets, and each harpoon takes 0.3 seconds to lock onto an enemy.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R22",
+    "text": "Mercenary: Tips: Slicing Winds is effective against single targets and groups. It deals 1150% total damage to one target (800% + 350% from Expose) and up to 3450% against three targets. Eviscerate deals 770% total damage to one target and does not properly hit multiple targets.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F23",
-    "text": "Harpoons do not recharge while in painting mode and cannot be fired without a target.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R23",
+    "text": "Mercenary: Tips: Eviscerate benefits from attack speed. It requires approximately four Soldier's Syringes to match Slicing Winds in single-target situations and approximately 24 when Slicing Winds hits three targets with all its hits.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F24",
-    "text": "Fired harpoons that no longer have a target will redirect to the nearest target, allowing for swarm builds by constantly firing at a single target.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R24",
+    "text": "Mercenary: Tips: Eviscerate prevents using other skills during its duration, while Slicing Winds does not. Brainstalks, Bandolier, or sufficient cooldown reduction can allow multiple consecutive uses of Slicing Winds.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F25",
-    "text": "Painting mode can be cancelled by pressing the secondary key, which depletes no charges and fires no harpoons.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R25",
+    "text": "Mercenary: Tips: Slicing Winds is a ranged attack, but its projectile is relatively slow. It is most effective at melee or close range. Its wide hitbox can strike many enemies.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F26",
-    "text": "Thermal Harpoons are treated as missiles for the Pocket I.C.B.M., tripling the amount of projectiles fired per cast and increasing their damage with more stacks.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R26",
+    "text": "Mercenary: Tips: Mercenary has a 1.0 proc coefficient on every skill, making him effective at triggering on-hit effects.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F27",
-    "text": "TR12 Gauss Auto-Turret is a Special skill with a 30-second cooldown that places a turret inheriting all your items.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R27",
+    "text": "Mercenary: Tips: Mercenary can be difficult to master and requires patience and practice. Learn to chain abilities and follow up attacks on Exposed enemies to reduce skill cooldowns.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F28",
-    "text": "The TR12 Gauss Auto-Turret fires a cannon for 100% damage and can place up to 2 turrets.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R28",
+    "text": "Mercenary: Tips: With enough Purity stacks, Mercenary can reduce Eviscerate's cooldown to one second and repeatedly use it. He can also move upward continuously by alternating Eviscerate with Blinding Assault or Focused Assault.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F29",
-    "text": "Up to 3 TR12 Gauss Auto-Turrets can be placed if the Engineer has a Lysate Cell, but additional stacks do not grant more turrets.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R29",
+    "text": "Mercenary: Tips: Use Transcendence to stay above 100% health during the Prismatic Trial to unlock Slicing Winds.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F30",
-    "text": "TR58 Carbonizer Turret is another Special skill with a 30-second cooldown that places a mobile turret inheriting all your items.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R30",
+    "text": "Mercenary: Lore: A noble on Europa faces an escalating rebellion and fears the mob will breach the palace. Distracted by the ticking of an antique clock, he fails to notice the Mercenary entering the chamber. The Mercenary eliminates him and leaves the palace, his footsteps masked by the clock.",
+    "source": "https://riskofrain2.wiki.gg/wiki/Mercenary"
   },
   {
-    "id": "F31",
-    "text": "The TR58 Carbonizer Turret fires a laser for 200% damage per second that slows enemies and can place up to 2 turrets.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R31",
+    "text": "MUL-T: Description: MUL-T is a playable character in Risk of Rain 2. A modified multi-purpose robot, MUL-T is highly durable due to its high health and armor. It can select two of four primary weapons and use them in two configurations: swapping between weapons and equipment via Retool, or using two primary weapons simultaneously in Power Mode. Completing the Verified challenge unlocks MUL-T.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F32",
-    "text": "TR58 Carbonizer Turrets are unlocked via the Engineer: Better With Friends Challenge, which requires recruiting 12 minions at one time.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R32",
+    "text": "MUL-T: Stats: Health: 200 (+60 per level). Health Regen: 1.5/s (+0.3 per level). Damage: 11 (+2.2 per level). Speed: 7 m/s. Acceleration: 30. Mass: 200. Armor: 12.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F33",
-    "text": "These turrets follow the Engineer and stick close by him, with a laser that has no damage falloff but inflicts a slow effect.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R33",
+    "text": "MUL-T: Skill: Auto-Nailgun. Type: Primary. Proc coefficient: 0.6. Rapidly fire nails for 70% damage. Finishes with a blast of 12 nails. Fires 12 nails per second, dealing 840% damage per second. Nails disappear past 40m and have a moderately wide corkscrew pattern. After releasing the primary key, there is a 1.152 second delay before firing again. The final burst causes slight recoil.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F34",
-    "text": "The maximum target range for TR58 Carbonizer Turrets appears to be noticeably shorter than that of the TR12 Gauss Auto-Turrets.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R34",
+    "text": "MUL-T: Skill: Rebar Puncher. Type: Primary. Proc coefficient: 1.0. Fire a piercing rebar that deals 600% damage. The base time between shots is 1.8s, resulting in approximately 333% damage per second.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F35",
-    "text": "Turrets will not receive new items that Engineer picks up after they have been deployed; their items are only updated upon redeployment.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R35",
+    "text": "MUL-T: Skill: Scrap Launcher. Type: Primary. Cooldown: 1.5s. Proc coefficient: 1.0. Fire a rocket that explodes for 360% damage. Hold up to four rockets. Rockets travel at 100 m/s and explode in a 7m radius. All four shots can be fired and reloaded every 2.4 seconds for 600% damage per second. Challenge: MUL-T: Pest Control.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F36",
-    "text": "Turrets will not inherit Queen's Gland, Empathy Cores, Focused Convergence, Lepton Daisy, Halcyon Seed, and Warbanner.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R36",
+    "text": "MUL-T: Skill: Power-Saw. Type: Primary. Proc coefficient: 1.0. Saw nearby enemies for 1000% damage per second. Each damage tick deals 100% damage, with ten ticks per second at base attack speed. Hitting an enemy pulls MUL-T slightly towards it. Challenge: MUL-T: Gotcha!",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F37",
-    "text": "The Visions of Heresy replace the turrets' primary attack with Hungering Gaze, significantly increasing their raw damage and proc potential.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R37",
+    "text": "MUL-T: Skill: Blast Canister. Type: Secondary. Cooldown: 6s. Proc coefficient: Canister: 1.0; Bomblets: 0.3. Launch a canister for 220% damage. It drops stun bomblets dealing 5x44% damage. Holding the secondary key displays the projectile's arc and blast radius.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F38",
-    "text": "The Shuriken allows the turrets to throw shurikens for extra damage and range, giving them an easy way to activate Kjaro's, Runald's, and Singularity Bands.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R38",
+    "text": "MUL-T: Skill: Transport Mode. Type: Utility. Cooldown: 6s. Proc coefficient: Charge: 1.0; Ram: 1.0. Zoom forward, gaining 200 armor and 220% movement speed. Deals 250% damage to enemies. Grants up to 45% additional speed. Ramming a large enemy ends the skill early, deals four times as much damage, and stuns the enemy. Can be used during Power-Saw without canceling it.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F39",
-    "text": "The turrets cannot use their inherited equipment unless it has a passive effect, even with Gesture of the Drowned.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R39",
+    "text": "MUL-T: Skill: Retool. Type: Special. Cooldown: 0.5s. Passively hold two equipment at once. Activating Retool switches the active equipment and MUL-T's primary attack. Swapping takes 0.4s.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F40",
-    "text": "Thus the only equipment that have any effect on turrets are the Fuel Array and any Elite Equipment.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R40",
+    "text": "MUL-T: Skill: Power Mode. Type: Special. Cooldown: 5s. Enter a heavy stance, equipping both primary attacks simultaneously. Gain 100 armor but lose movement speed. The actual movement speed multiplier is approximately 66%. Challenge: MUL-T: Seventh Day.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F41",
-    "text": "The TR12 Gauss Auto-Turrets and TR58 Carbonizer Turrets have almost identical damage output and proc rate, making on-hit items like the Tri-Tip Dagger universally good for both.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R41",
+    "text": "MUL-T: Tips: With enough attack speed, the recoil of Auto-Nailgun's final burst can knock MUL-T back enough to keep the player indefinitely in the air. This can also be achieved by timing the final burst while wielding two Nailguns in Power Mode.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F42",
-    "text": "The turrets' attacks do not have a specific maximum range, but instead have a maximum distance where they will notice and attack an enemy.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R42",
+    "text": "MUL-T: Tips: Use Blast Canister to stun groups of enemies and maximize the effectiveness of MUL-T's primary weapons.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F43",
-    "text": "This is particularly problematic for fighting airborne enemies, as TR58 Carbonizer Turrets will rarely target them due to their shorter maximum range.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R43",
+    "text": "MUL-T: Tips: Transport Mode's armor also applies to fall damage. Use it before landing to greatly reduce the damage taken.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F44",
-    "text": "Acquiring a Purity will reduce the cooldown of Thermal Harpoons and Hungering Gaze to 0.5 seconds.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R44",
+    "text": "MUL-T: Tips: Ramming a large enemy, such as a Stone Golem, in Transport Mode stuns it and instantly ends the duration. Smaller enemies are not stunned, but MUL-T can plow through them and damage everything in an area.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F45",
-    "text": "When using both Purity and Visions of Heresy, the turrets' raw damage output is dramatically increased to 4 times their normal amount.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R45",
+    "text": "MUL-T: Tips: Rebar Puncher's high single-shot damage synergizes well with Crowbar. Stacked Crowbars can allow the player to defeat Stone Golems in one shot and deal significant boss damage. Offensive drones and damage-over-time effects such as Bleed can reduce Crowbar effectiveness.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F46",
-    "text": "Thermal Harpoons can be further augmented with Pocket I.C.B.M., leading to a huge barrage of harpoons every few seconds.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R46",
+    "text": "MUL-T: Tips: Rebar Puncher can be fired rapidly by equipping it in both primary and miscellaneous loadout slots and cycling weapons with Retool. This reduces the cooldown between shots by 1.3 seconds. Use Retool after each shot. The method is faster than normal firing until reaching 360% or more attack speed.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F47",
-    "text": "Both Pressure Mines and Spider Mines can be stuck onto the outside surface of the Bubble Shield.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R47",
+    "text": "MUL-T: Tips: Power-Saw can be used while sprinting and during Transport Mode as long as the primary button is held down. This also applies while using Volcanic Egg.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F48",
-    "text": "Crowbars are highly useful for both mines, and placing Spider Mines on elevated positions may allow them to jump onto airborne enemies.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R48",
+    "text": "MUL-T: Tips: Auto-Nailgun fires its final burst if canceled by entering Transport Mode, but does not do so if canceled by Blast Canister or Retool.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F49",
-    "text": "Spider Mines can also be placed onto allies and other Survivors, unlike the immobile Pressure Mines.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R49",
+    "text": "MUL-T: Tips: Backup Magazine increases the number of Blast Canisters held. Leaving Power Mode immediately recharges all Blast Canister stacks. With many magazines, quickly entering and exiting Power Mode is faster than waiting for natural recharges.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F50",
-    "text": "Stacking Bandolier can lead to constant uptime of Bubble Shield, allowing for good cover and refreshing the turrets' cooldown.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R50",
+    "text": "MUL-T: Tips: Backup Magazine affects MUL-T's secondary fire in Power Mode, but has a meaningful effect only for Scrap Launcher. Scrap Launcher still reloads only four shots at once, so only the first barrage is improved during sustained fire.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F51",
-    "text": "A single Hardlight Afterburner allows for nearly 100% uptime of Bubble Shield, and the Bubble Shield can be used to avoid the Genesis Supernova.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R51",
+    "text": "MUL-T: Tips: Scrap Launcher's knockback can make it difficult to use against aerial targets, but can also knock flying enemies downwards. Learning to aim and predict projectile trajectories is important.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F52",
-    "text": "Moving the targeting reticle of Thermal Harpoons off of a target resets the lock-on delay, allowing the player to immediately target them again.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R52",
+    "text": "MUL-T: Tips: Power-Saw pulls MUL-T forward when striking a target, allowing the player to cling to and strafe around larger enemies.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F53",
-    "text": "Stacking several Bustling Fungus and placing TR12 Gauss Auto-Turrets beside one another is an effective method for dealing with bosses and high-damage enemies.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R53",
+    "text": "MUL-T: Tips: Power Mode can effectively double damage output at the cost of movement speed. Two Power-Saws provide 2000% DPS and 20 procs per second. Two Auto-Nailguns help compensate for their low proc coefficient by triggering more on-hit effects.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F54",
-    "text": "It is not recommended to pick up Transcendence if using the Bustling Fungus strategy, as it heals based on a percentage of max HP which will become 1.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R54",
+    "text": "MUL-T: Tips: In Power Mode, equipping Power-Saw as the primary and Auto-Nailgun as the second weapon gives Auto-Nailgun the same spread as Power-Saw, resulting in no spread. Rebar Puncher as the primary also reduces Auto-Nailgun spread. Auto-Nailgun projectiles disappear past 40m and cannot be used to snipe.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F55",
-    "text": "Acquiring Rejuvenation Rack, N'kuhana's Opinion, and as many Bustling Fungus as possible will allow the stationary TR12 Gauss Auto-Turret to unleash a constant barrage of attacks.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R55",
+    "text": "MUL-T: Tips: Hooks of Heresy does not replace the secondary skill in Power Mode, allowing the second primary attack to remain available. Essence of Heresy replaces Retool, making the second primary attack and second equipment inaccessible. It can also replace Power Mode, making the second primary attack inaccessible.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F56",
-    "text": "It is not recommended to obtain Weeping Fungus if using the TR12 Gauss Auto-Turrets, as it will not activate healing on Engineer's stationary turrets.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R56",
+    "text": "MUL-T: Tips: Purity reduces Scrap Launcher's cooldown to the minimum of 0.5 seconds, substantially increasing firepower. Alien Head also affects the cooldown, but the result is less noticeable.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F57",
-    "text": "Red Whip is extremely strong on Engineer as his placement of turrets do not deactivate its buff, and he can fully utilize Thermal Harpoons without negating its effects.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R57",
+    "text": "MUL-T: Tips: Scrap Launcher is similar to Artificer's Plasma Bolt. It deals more damage, has a slightly larger blast radius, and reloads four charges at once, but suffers from sweet spot damage falloff. It strongly benefits from Brilliant Behemoth, which can trigger explosions on impact and for each enemy hit by the explosion.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F58",
-    "text": "TR12 Gauss Auto-Turrets can block each other's shots if they're placed too close to each other, so careful placement maximizes damage output.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R58",
+    "text": "MUL-T: Lore: MUL-T is a modified multi-purpose robot brought to a repair hangar for maintenance. Workers Hiroshi and Rico discover that its learning module has been restricted by the manufacturer. They experiment with teaching it gestures and recognizing a corporate employee. Before the employee notices their actions, they close the access panel and send MUL-T away, planning to reset it later.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   },
   {
-    "id": "F59",
-    "text": "A fantastic and consistent placement of turrets is upon the spikes on the Teleporter, as they will be protected from any grounded enemies.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
-  },
-  {
-    "id": "F60",
-    "text": "There are also some spots on maps where it is possible to place turrets within the terrain, allowing them to still fire outwards but be unable to be damaged.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
-  },
-  {
-    "id": "F61",
-    "text": "Getting plenty of AoE and/or on-hit items for the player's TR58 Carbonizer Turrets, along with some healing items like Monster Tooth, will turn them into fairly self-sufficient powerhouses.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
-  },
-  {
-    "id": "F62",
-    "text": "Stacking Harvester's Scythe and enough Lens-Maker's Glasses to reach guaranteed critical strike chance is a method to amass large amounts of healing on TR58 Carbonizer Turrets.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
-  },
-  {
-    "id": "F63",
-    "text": "Due to the aggressive behavior of TR58 Carbonizer Turrets, Focus Crystals might be useful when they haphazardly charge into enemies.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
-  },
-  {
-    "id": "F64",
-    "text": "Both turrets greatly benefit from Dio's Best Friend, as the 3-second invincibility time will always reset on newly deployed turrets.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
-  },
-  {
-    "id": "F65",
-    "text": "The Pluripotent Larva has a similar effect, although it corrupts all possible items into void items, which is especially pertinent for the Bustling Fungus strategy.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
-  },
-  {
-    "id": "F66",
-    "text": "Engineer does not gain gold when his turrets are hit if they have the Roll of Pennies.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
-  },
-  {
-    "id": "F67",
-    "text": "Both turrets benefit from the Wake of Vultures and have a good chance of stacking multiple Elite buffs at a time.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
-  },
-  {
-    "id": "F68",
-    "text": "TR12 Gauss Auto-Turrets can be used to press the pressure plates on Abandoned Aqueduct, though TR58 Carbonizer Turrets are liable to walk off them.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
-  },
-  {
-    "id": "F69",
-    "text": "A very risky but rewarding strategy is to acquire the Fuel Array at the start of a run, as both turrets get their own and will explode when sufficiently damaged.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
-  },
-  {
-    "id": "F70",
-    "text": "Having a Lysate Cell lets Engineer deploy 3 turrets at a time, instead of 2, but stacking more Lysate Cells will not further increase the number of turrets.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
-  },
-  {
-    "id": "F71",
-    "text": "Players should be aware that their turrets' kills don't count toward the user's Infusion HP boost, requiring them to each kill 100 enemies to receive the full boost.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
-  },
-  {
-    "id": "F72",
-    "text": "The Spare Drone Parts will dramatically empower the turrets, giving them more attack speed, reduced cooldowns, an extra chain gun attack, and a bonus attack akin to an AtG Missile Mk. 1.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
-  },
-  {
-    "id": "F73",
-    "text": "The boss (and most AI entities in the game) only switches targets whenever their current one is dead or they receive damage from a different entity.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
-  },
-  {
-    "id": "F74",
-    "text": "So as long as the Engineer does not attack Mithrix directly, aggro will not swap between them and their turrets.",
-    "source": "https://riskofrain2.fandom.com/wiki/Engineer"
+    "id": "R59",
+    "text": "MUL-T: Trivia: MUL-T has the highest base health of any selectable survivor and the lowest base damage stat, at 11. Its Janitor skin references HAN-D from Risk of Rain. MUL-T is internally called Toolbot. Its primary skills are homages to Quake weapons: Nailgun, Railgun, Rocket Launcher, and Gauntlet.",
+    "source": "https://riskofrain2.wiki.gg/wiki/MUL-T"
   }
 ]
